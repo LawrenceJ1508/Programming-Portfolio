@@ -55,7 +55,7 @@ A collection of my programming activities, exercises, and projects.
 
 ## 🔗 Find Me
 
-- GitHub: [@looonaS](https://github.com/looonaS)
+- GitHub: [@LawrenceJ1508](https://github.com/LawrenceJ1508)
 
 ---
 
