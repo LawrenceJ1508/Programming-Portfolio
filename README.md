@@ -2,7 +2,7 @@
 
 # Lawrence Jay R. Natac
 
-*A student exploring programming, one project at a time.*
+*Student | Java Programmer in Progress*
 
 [GitHub](https://github.com/looonaS)
 
@@ -10,35 +10,61 @@
 
 ---
 
-## 👋 About Me
+## 🌟 About Me
 
-I'm Lawrence Jay R. Natac. I'm learning programming and building my skills through hands-on activities and personal projects. I enjoy figuring out how things work, solving problems, and improving my code as I learn.
+Hello! I'm Lawrence Jay R. Natac. I'm a student learning programming and building my skills one project at a time. I enjoy exploring how things work, solving problems, and finding ways to make my code better.
 
-## 💻 Programming
+I'm still learning, and I see every activity and project as an opportunity to improve.
 
-- **Java** — currently learning and practicing
-- Object-oriented programming
-- Problem-solving and basic data structures
-- GUI development with Java Swing
+---
+
+## 💻 Programming Language
+
+- Java ☕
+
+---
+
+## 🛠️ Concepts & Technologies
+
+- Object-Oriented Programming
+- Methods and method invocation
+- Arrays and data handling
+- Java Swing and GUI development
+- Basic program logic and problem-solving
+
+---
 
 ## 📂 My Projects
 
-A collection of my programming exercises, school activities, and projects.
+A collection of my programming activities, exercises, and projects.
 
-### Java Programming
-- Methods and method invocation
-- Arrays and collections
-- Object-oriented programming
-- Java Swing applications
+### ☕ Java Programming
 
-> More projects will be added as I continue learning.
+- Java fundamentals and practice exercises
+- Methods and arrays
+- Object-oriented programming activities
+- GUI applications using Java Swing
+
+*Individual project links and descriptions will be added as the work is organized in this repository.*
+
+---
 
 ## 🌱 Currently Learning
 
-- Writing cleaner, more organized code
-- Improving problem-solving skills
-- Building programs with graphical interfaces
-- Understanding object-oriented programming more deeply
+- Writing cleaner and more organized code
+- Improving my Java programming fundamentals
+- Applying object-oriented programming concepts
+- Building practical applications
+
+---
+
+## ⚡ A Little About Me
+
+- 🧩 I enjoy solving Rubik's cubes.
+- 🎮 I enjoy gaming in my free time.
+- 🌙 I like spending late nights watching anime.
+
+---
 
 ## 🔗 Find Me
 
@@ -48,6 +74,6 @@ A collection of my programming exercises, school activities, and projects.
 
 <div align="center">
 
-*Thanks for stopping by!*
+*Thanks for visiting my profile!*
 
 </div>
