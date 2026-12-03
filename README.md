@@ -49,7 +49,8 @@ A collection of my programming activities, exercises, and projects.
 
 - 🧩 I enjoy solving Rubik's cubes.
 - 🎮 I enjoy gaming in my free time.
-- 🌙 I like to spend.
+- 🌙 I like to waste money.
+
 
 ---
 
