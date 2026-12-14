@@ -28,8 +28,6 @@ I'm still learning, and I see every activity and project as an opportunity to im
 
 A collection of my programming activities, exercises, and projects.
 
-### ☕ Java Programming
-
 - [Java Task 1](Source%20Code/ITE103_NATAC_LAWRENCE_TASK1.java)
 - [Java Task 2](Source%20Code/ITE103_NATAC_LAWRENCE_TASK2.java)
 - [Java Task 3](Source%20Code/ITE_NATAC_LAWRENCE_TASK3.java)
