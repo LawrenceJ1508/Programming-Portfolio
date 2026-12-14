@@ -24,15 +24,16 @@ I'm still learning, and I see every activity and project as an opportunity to im
 
 ---
 
-
 ## 📂 My Projects
 
 A collection of my programming activities, exercises, and projects.
 
 ### ☕ Java Programming
 
-- Java fundamentals and practice exercises
-
+- [Java Task 1](Source%20Code/ITE103_NATAC_LAWRENCE_TASK1.java)
+- [Java Task 2](Source%20Code/ITE103_NATAC_LAWRENCE_TASK2.java)
+- [Java Task 3](Source%20Code/ITE_NATAC_LAWRENCE_TASK3.java)
+- [Java Task 4 - Package](Source%20Code/ITE103_NATAC_LAWRENCE_TASK4PACKAGE.java)
 
 ---
 
@@ -50,7 +51,6 @@ A collection of my programming activities, exercises, and projects.
 - 🧩 I enjoy solving Rubik's cubes.
 - 🎮 I enjoy gaming in my free time.
 - 🌙 I like to waste money.
-
 
 ---
 
